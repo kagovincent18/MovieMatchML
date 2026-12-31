@@ -3,6 +3,31 @@
 A beginner-friendly content-based movie recommendation system
 built using Python and Scikit-learn.
 
+### project structure
+
+MovieMatchML/
+│
+├── data/
+│   ├── raw/
+│   └── processed/
+│
+├── notebooks/
+│   └── exploration.ipynb
+│
+├── src/
+│   ├── data_preparation.py
+│   ├── model_training.py
+│   └── prediction.py
+|   └── eda.py 
+│
+├── models/
+│
+├── results/
+│
+├── requirements.txt
+├── README.md
+└── .gitignore
+
 ## Project Progress
 
 ### Day 1
